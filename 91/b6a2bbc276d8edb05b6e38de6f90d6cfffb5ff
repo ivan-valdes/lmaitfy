@@ -1,0 +1,20 @@
+README.md
+  h_2a1163c2b81531 1-31
+app.js
+  h_2a1163c2b81531 1-119
+index.html
+  h_2a1163c2b81531 1-49
+style.css
+  h_2a1163c2b81531 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "91b6a2bbc276d8edb05b6e38de6f90d6cfffb5ff",
+  "prompts": {},
+  "humans": {
+    "h_2a1163c2b81531": {
+      "author": "Valdes Ivan <ivaldes@ikerlan.es>"
+    }
+  }
+}
