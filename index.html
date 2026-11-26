@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The question was meant for an AI. The link is for you. Build your own Let me AI that for you.">
+  <meta name="color-scheme" content="light dark"><title>Let me AI that for you · LMAITFY</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ccff7d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='36'%3E✳%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="brand" href="./" aria-label="LMAITFY, home"><span class="brand-icon">✳</span> LM<span class="brand-ai">AI</span>TFY<span class="brand-dot">.</span></a><div class="header-right"><span class="header-note">Fewer questions. Better links.</span><button id="theme" class="icon-button" aria-label="Switch theme">◐</button></div></header>
+  <main>
+    <section id="creator" class="creator">
+      <div class="eyebrow"><span class="live-dot"></span> THE INTERNET CLASSIC. UPGRADED.</div>
+      <h1>Let me <span class="ai-word">AI<svg viewBox="0 0 160 16" aria-hidden="true"><path d="M3 12 Q78 -2 155 9"/></svg></span><br>that for you<span class="accent">.</span></h1>
+      <p class="intro">Some questions deserve an answer.<br>And others deserve <strong>this link.</strong></p>
+      <form id="create-form" class="composer">
+        <div class="composer-top"><span class="label">01 <span>PICK WHO ANSWERS</span></span><span class="small-note">You choose. The AI does the work.</span></div>
+        <div class="providers" role="group" aria-label="AI assistant">
+          <button class="provider active" type="button" data-provider="claude" aria-pressed="true"><span class="provider-mark claude-mark">✳</span>Claude<span class="selection-dot"></span></button>
+          <button class="provider" type="button" data-provider="chatgpt" aria-pressed="false"><span class="provider-mark gpt-mark">◎</span>ChatGPT<span class="selection-dot"></span></button>
+          <button class="provider" type="button" data-provider="gemini" aria-pressed="false"><span class="provider-mark gemini-mark">✦</span>Gemini<span class="selection-dot"></span></button>
+        </div>
+        <div class="input-heading"><label class="label" for="prompt">02 <span>THE QUESTION YOU WERE ASKED</span></label><span id="count">0 / 500</span></div>
+        <textarea id="prompt" maxlength="500" rows="3" required placeholder="How do I convert a PDF to Word?" aria-describedby="prompt-help"></textarea>
+        <div class="examples"><span>Need inspiration?</span><button type="button" data-example="How do I convert a PDF to Word?">The usual PDF ↗</button><button type="button" data-example="How do I center a div in CSS?">The rebellious div ↗</button><button type="button" data-example="Write an email saying that this meeting could have been an email.">Another meeting ↗</button></div>
+        <div class="composer-actions"><p id="prompt-help"><span>↳</span> A small link. A big hint.</p><div class="action-buttons"><button id="preview" type="button" class="button secondary">▷ <span>Preview</span></button><button type="submit" class="button primary">Create link <span>↗</span></button></div></div>
+        <div id="result" class="result" hidden><label for="share-url">Your hint is ready. Send it with love.</label><div class="link-row"><input id="share-url" readonly aria-label="Share link"><button type="button" class="button primary" id="copy-link">Copy link</button><a id="open-link" class="icon-button" aria-label="Open the link" href="#">↗</a></div><p>The question travels inside the link. Whoever has it will see it.</p></div>
+      </form>
+      <div class="how-it-works"><div><span>01</span> Write the question</div><i>⟶</i><div><span>02</span> Share the hint</div><i>⟶</i><div><span>03</span> Let them learn</div></div>
+      <div class="editorial"><span>A NATURAL EVOLUTION</span><p>It used to be "just Google it".<br>Now it's <em>"ask an AI".</em></p><span class="editorial-star">✳</span></div>
+    </section>
+    <section id="player" class="player" hidden>
+      <div class="player-top"><button id="back" class="text-button">← Create my link</button><span id="preview-badge" class="badge" hidden>PREVIEW</span><span class="small-note">A small demonstration.</span></div>
+      <div class="lesson-heading"><div class="eyebrow">A TUTORIAL NOBODY ASKED FOR</div><h2 id="lesson-title">First, open the AI.</h2><p id="lesson-subtitle">Step by step. You've got this.</p></div>
+      <div id="scene" class="scene claude">
+        <div class="browser-bar"><div class="traffic"><b></b><b></b><b></b></div><span id="fake-url">claude.ai</span><span>↗</span></div>
+        <div class="mock-app"><aside class="mock-sidebar"><span id="sidebar-mark">✳</span><span>＋</span><span>☷</span><span class="sidebar-bottom">◯</span></aside><div class="mock-content"><div class="mock-top"><span id="mock-name">Claude</span><span class="mock-avatar">T</span></div><div class="mock-center"><div id="mock-symbol" class="mock-symbol">✳</div><h3 id="mock-greeting">Where should we start?</h3><div id="mock-input" class="mock-input"><div id="typed" class="typed"></div><span id="mock-placeholder">How can I help you today?</span><div class="mock-tools"><span>＋</span><span id="model-label">Claude</span><button type="button" id="mock-send" aria-label="Simulated send" tabindex="-1">↑</button></div></div><p class="mock-caption">A question is a good start.</p></div></div></div>
+        <svg id="cursor" class="fake-cursor" width="30" height="36" viewBox="0 0 30 36" aria-hidden="true"><path d="M3 2L4 28L11 21L17 33L23 30L17 19L27 18Z" fill="white" stroke="#151515" stroke-width="2"/></svg>
+      </div>
+      <div class="playback-controls"><div class="steps" aria-label="Progress"><span class="step">01 Open</span><span class="step">02 Type</span><span class="step">03 Ask</span></div><button id="skip" class="text-button">Skip animation →</button></div>
+      <div id="ending" class="ending" hidden><span class="ending-tag">AND THAT WAS IT.</span><h2>See? It wasn't that hard<span class="accent">.</span></h2><p>Your turn now. Copy the question and take it to <span id="ending-provider">Claude</span>.</p><div class="ending-actions"><button id="copy-prompt" class="button primary">Copy question</button><a id="visit" class="button secondary" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new">Open Claude ↗</a><button id="replay" class="text-button">↻ Replay</button></div><p class="handoff-note">Paste the question into the assistant. It may ask you to sign in.</p></div>
+      <p class="simulation-note">Animated recreation, not a real session. Your question is not sent to any provider from this page.</p>
+    </section>
+  </main>
+  <footer><a href="https://buymeacoffee.com/ivaldes" target="_blank" rel="noopener noreferrer">Buy me a coffee ☕</a><span>Inspired by <a href="https://es.lmgtfy.com/" target="_blank" rel="noopener noreferrer">LMGTFY ↗</a> · Not affiliated with any provider.</span><span class="footer-mark">HUMAN MADE QUESTION. AI NEXT.</span></footer>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
