@@ -1,0 +1,19 @@
+README.md
+  s_bed0e8719c34de::t_436c7556e018a1 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "69e65e7d847532bb26392fe42bf813d42643044c",
+  "prompts": {},
+  "sessions": {
+    "s_bed0e8719c34de": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_de80ecb0bffecdppllFY7G2OKT",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Valdes Ivan <ivaldes@ikerlan.es>"
+    }
+  }
+}
