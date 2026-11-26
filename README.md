@@ -4,7 +4,7 @@ The classic LMGTFY meme, upgraded for the AI era. Pick an assistant (Claude, Cha
 
 Static site: no build, no backend, no API keys. Works on GitHub Pages as-is.
 
-**Live: https://YOUR_USER.github.io/lmaitfy/** (update after first deploy)
+**Live: https://ivan-valdes.github.io/lmaitfy/**
 
 ## Run locally
 
